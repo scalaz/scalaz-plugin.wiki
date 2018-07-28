@@ -17,3 +17,4 @@ Welcome to the scalaz-plugin wiki!
  * https://github.com/c676228/scalatest/blob/9f5b4ad81f4480d6f49ad9ae8bdb716285e82c9b/test/files/run/analyzerPlugins.scala
  * https://github.com/hrhino/evil/blob/6846cc36085f2cdd276b1b8f1533c2a3676177f4/src/main/scala/plugin.scala
  * https://github.com/sbt/sbt-ynolub
+ * https://github.com/radlab/avro-scala-compiler-plugin/blob/88ae1d35649f199d55309333069bd02963252aab/src/main/scala/plugin/ObjectGen.scala#L59
